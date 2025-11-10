@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CMakeSharedSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" GENERATION_DIR="build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug" CONFIG_NAME="Debug" TOOLCHAIN_NAME="qt-MinGW" />
+      <configuration PROFILE_NAME="Release" ENABLED="true" GENERATION_DIR="build/Desktop_Qt_6_9_0_MinGW_64_bit-Release" CONFIG_NAME="Release" TOOLCHAIN_NAME="qt-MinGW" />
+      <configuration PROFILE_NAME="Release-覆盖率" ENABLED="true" CONFIG_NAME="Release" TOOLCHAIN_NAME="qt-MinGW" GENERATION_OPTIONS="-DCMAKE_CXX_FLAGS=--coverage -DCMAKE_C_FLAGS=--coverage" />
+    </configurations>
+  </component>
+</project>

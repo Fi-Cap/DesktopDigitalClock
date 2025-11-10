@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="DesktopDigitalClock" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="true" PASS_PARENT_ENVS_2="true" PROJECT_NAME="DesktopDigitalClock" TARGET_NAME="DesktopDigitalClock" CONFIG_NAME="Debug" RUN_PATH="$PROJECT_DIR$/bin/DesktopDigitalClock.exe">
+    <method v="2">
+      <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      <option name="RunConfigurationTask" enabled="true" run_configuration_name="package" run_configuration_type="ShConfigurationType" />
+    </method>
+  </configuration>
+</component>

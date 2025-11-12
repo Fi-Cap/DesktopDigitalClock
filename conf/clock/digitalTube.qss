@@ -1,0 +1,15 @@
+#labelTime {
+    background: #030303; /* 黑色背景 */
+    color: #ff0000;   /* 红色数字 */
+    border-radius: 4px;
+    padding: 4px 12px;
+    /* 发光效果 */
+    text-shadow: 0 0 6px #ff0000, 0 0 16px #ff0000;
+    /* 玻璃罩感 */
+    border: 1px solid #343;
+    box-shadow: 0 0 16px #ff0000 inset, 0 0 8px #fff3;
+}
+
+#labelBack {
+    color: rgba(0, 0, 0, 255);
+}

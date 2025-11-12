@@ -1,5 +1,0 @@
-<RCC>
-    <qresource prefix="/clock">
-        <file>font/DigitalNumbers/DigitalNumbers.ttf</file>
-    </qresource>
-</RCC>

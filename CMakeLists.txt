@@ -18,7 +18,7 @@ qt_add_executable(DesktopDigitalClock
     dirdefine.h
     config.h config.cpp
     dirdefine.cpp
-    common.qrc
+    conf/clock/default.qss
 )
 
 target_link_libraries(DesktopDigitalClock

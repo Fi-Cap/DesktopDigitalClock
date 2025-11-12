@@ -10,20 +10,19 @@ class Config : public QObject
     Q_OBJECT
 public:
     explicit Config(QObject *parent);
+    explicit Config();
 
-    explicit Config(const QString &source);
+    ~Config() override;
 
-    ~Config();
+    QVariant &getData(const QString &key);
 
     void setData(const QString &key, const QVariant &value);
-    QVariantHash &getDataMap();
-
     void save();
     void load();
 
 private:
     QVariantHash m_map;
-    QFile m_cfg = QFile(DIR_CONF "/config.json");
+    QFile m_cfg = QFile(FILE_CONF_CONFIG_JSON);
 signals:
 };
 

@@ -6,29 +6,31 @@
 Config::Config(QObject *parent) {
 }
 
-Config::Config(const QString &source) {
-    m_cfg.setFileName(source);
-    m_cfg.open(QIODevice::ReadWrite);
+Config::Config() {
 }
 
 Config::~Config() {
-    m_cfg.close();
+    if (m_cfg.isOpen()) m_cfg.close();
 }
 
-QVariantHash &Config::getDataMap() {
-    return this->m_map;
+QVariant &Config::getData(const QString &key) {
+    return this->m_map[key];
 }
 
 void Config::setData(const QString &key, const QVariant &value) {
     this->m_map[key] = value;
 }
 void Config::save() {
+    m_cfg.open(QIODevice::WriteOnly | QIODevice::Text);
     QJsonObject obj = QJsonObject::fromVariantHash(this->m_map);
     QJsonDocument doc = QJsonDocument(obj);
     m_cfg.write(doc.toJson());
+    m_cfg.close();
 }
 
 void Config::load() {
+    m_cfg.open(QIODevice::ReadOnly | QIODevice::Text);
     QJsonDocument doc = QJsonDocument::fromJson(m_cfg.readAll());
     m_map = doc.object().toVariantHash();
+    m_cfg.close();
 }
